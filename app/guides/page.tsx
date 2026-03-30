@@ -2,26 +2,25 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import * as LucideIcons from "lucide-react";
 import { ArrowRight, Phone } from "lucide-react";
-import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
 import { GUIDES } from "@/content/guides";
 
 export const metadata: Metadata = {
   title: "Guides",
   description:
-    "Practical guides for navigating community resources in the Cedar Valley — how to ask for help, what to prepare, and when to use 211 vs 988.",
+    "Practical guides for navigating community resources in the Cedar Valley: how to ask for help, what to prepare, and when to use 211 vs 988.",
 };
 
 export default function GuidesPage() {
   return (
     <div>
-      <div className="border-b border-border bg-muted">
-        <div className="section-padding section-width py-10 md:py-14">
-          <h1 className="font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
+      <div className="border-b border-dashed border-border section-warm">
+        <div className="section-padding section-width py-12 md:py-16">
+          <h1 className="font-display text-3xl font-medium tracking-tight text-foreground md:text-5xl">
             Guides
           </h1>
-          <p className="mt-3 max-w-xl text-lg text-muted-foreground">
-            Practical advice for navigating community resources — whether
+          <p className="mt-3 max-w-xl text-base text-muted-foreground md:text-lg">
+            Practical advice for navigating community resources, whether
             you&apos;re seeking help for yourself or supporting someone else.
           </p>
         </div>
@@ -31,32 +30,32 @@ export default function GuidesPage() {
         <div className="reading-width space-y-0">
           {GUIDES.map((guide, index) => {
             const IconComponent =
-              (LucideIcons as unknown as Record<string, React.ComponentType<{ className?: string }>>)[
+              (LucideIcons as unknown as Record<string, React.ComponentType<{ className?: string; strokeWidth?: number }>>)[
                 guide.icon
               ] || LucideIcons.BookOpen;
 
             return (
               <article key={guide.id} id={guide.id}>
-                {index > 0 && <Separator className="my-12 md:my-16" />}
+                {index > 0 && (
+                  <div className="my-12 border-t border-dashed border-border md:my-16" />
+                )}
                 <div className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">
-                    <IconComponent className="h-5 w-5 text-primary" />
-                  </div>
+                  <IconComponent className="mt-1 size-8 shrink-0 text-foreground/60" strokeWidth={1.5} />
                   <div>
-                    <h2 className="font-display text-2xl font-semibold tracking-tight text-foreground md:text-3xl">
+                    <h2 className="font-display text-2xl font-medium tracking-tight text-foreground md:text-3xl">
                       {guide.title}
                     </h2>
                     <p className="mt-1.5 text-muted-foreground">{guide.summary}</p>
                   </div>
                 </div>
 
-                <div className="prose-cedar mt-8">
+                <div className="mt-8">
                   {guide.content.split("\n\n").map((block, i) => {
                     if (block.startsWith("### ")) {
                       return (
                         <h3
                           key={i}
-                          className="mb-3 mt-8 text-lg font-semibold text-foreground"
+                          className="mb-3 mt-8 text-lg font-medium text-foreground"
                         >
                           {block.replace("### ", "")}
                         </h3>
@@ -66,7 +65,7 @@ export default function GuidesPage() {
                       return (
                         <p
                           key={i}
-                          className="mb-4 font-semibold text-foreground"
+                          className="mb-4 font-medium text-foreground"
                         >
                           {block.replace(/\*\*/g, "")}
                         </p>
@@ -82,14 +81,18 @@ export default function GuidesPage() {
                           className={`mb-4 space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground ${isOrdered ? "list-decimal" : "list-disc"}`}
                         >
                           {items.map((item, j) => (
-                            <li key={j}>
-                              {item
-                                .replace(/^[-\d]+[.)]\s*/, "")
-                                .replace(
-                                  /\*\*(.*?)\*\*/g,
-                                  '<strong class="font-semibold text-foreground">$1</strong>'
-                                )}
-                            </li>
+                            <li
+                              key={j}
+                              className="[&_strong]:font-medium [&_strong]:text-foreground"
+                              dangerouslySetInnerHTML={{
+                                __html: item
+                                  .replace(/^[-\d]+[.)]\s*/, "")
+                                  .replace(
+                                    /\*\*(.*?)\*\*/g,
+                                    '<strong>$1</strong>'
+                                  ),
+                              }}
+                            />
                           ))}
                         </Tag>
                       );
@@ -101,18 +104,18 @@ export default function GuidesPage() {
                       return (
                         <div
                           key={i}
-                          className="my-6 overflow-hidden rounded-lg border border-border"
+                          className="my-6 overflow-hidden border border-dashed border-border"
                         >
                           <table className="w-full text-sm">
                             <thead>
-                              <tr className="bg-muted">
+                              <tr className="section-warm">
                                 {rows[0]
                                   ?.split("|")
                                   .filter(Boolean)
                                   .map((cell, ci) => (
                                     <th
                                       key={ci}
-                                      className="px-4 py-2.5 text-left font-semibold text-foreground"
+                                      className="px-4 py-2.5 text-left font-medium text-foreground"
                                     >
                                       {cell.trim()}
                                     </th>
@@ -121,7 +124,7 @@ export default function GuidesPage() {
                             </thead>
                             <tbody>
                               {rows.slice(1).map((row, ri) => (
-                                <tr key={ri} className="border-t border-border">
+                                <tr key={ri} className="border-t border-dashed border-border">
                                   {row
                                     .split("|")
                                     .filter(Boolean)
@@ -134,7 +137,7 @@ export default function GuidesPage() {
                                             .trim()
                                             .replace(
                                               /\*\*(.*?)\*\*/g,
-                                              '<strong class="font-semibold text-foreground">$1</strong>'
+                                              '<strong class="font-medium text-foreground">$1</strong>'
                                             ),
                                         }}
                                       />
@@ -153,7 +156,7 @@ export default function GuidesPage() {
                         dangerouslySetInnerHTML={{
                           __html: block.replace(
                             /\*\*(.*?)\*\*/g,
-                            '<strong class="font-semibold text-foreground">$1</strong>'
+                            '<strong class="font-medium text-foreground">$1</strong>'
                           ),
                         }}
                       />
@@ -165,14 +168,12 @@ export default function GuidesPage() {
           })}
         </div>
 
-        <Separator className="my-12 md:my-16" />
+        <div className="my-12 border-t border-dashed border-border md:my-16" />
 
         <div className="reading-width">
-          <div className="rounded-xl border border-error-700/10 bg-[hsl(4_50%_96%)] p-6 text-center">
-            <div className="mb-3 flex justify-center">
-              <Phone className="h-5 w-5 text-error-700" />
-            </div>
-            <h3 className="font-display text-lg font-semibold text-neutral-950">
+          <div className="border border-dashed border-error-700/20 bg-[hsl(4_50%_96%)] p-6 text-center">
+            <Phone className="mx-auto mb-3 size-8 text-error-700/70" strokeWidth={1.5} />
+            <h3 className="font-display text-lg font-medium text-neutral-950">
               Need immediate help?
             </h3>
             <p className="mt-1 text-sm text-neutral-700">
@@ -193,7 +194,7 @@ export default function GuidesPage() {
               Know a resource or tip we should add?
             </p>
             <Link href="/submit">
-              <Button className="gap-2 rounded-xl px-6">
+              <Button className="gap-2 rounded-none px-6">
                 Submit a resource
                 <ArrowRight className="h-4 w-4" />
               </Button>

@@ -5,7 +5,30 @@ import { useRouter } from "next/navigation";
 import { Search, ArrowRight, Compass } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import { Marquee } from "@/components/ui/marquee";
 import { Separator } from "@/components/ui/separator";
+
+const MARQUEE_ROW_1 = [
+  "Where can I find a food pantry?",
+  "How do I get rent assistance?",
+  "Where is the nearest shelter?",
+  "How do I access free healthcare?",
+];
+
+const MARQUEE_ROW_2 = [
+  "Who offers free counseling?",
+  "How do I apply for SNAP benefits?",
+  "Where can I get utility bill help?",
+  "How do I find job training programs?",
+];
+
+const MARQUEE_ROW_3 = [
+  "Where can I find childcare help?",
+  "How do I call 211 for referrals?",
+  "What transportation options exist?",
+  "How do I get legal aid nearby?",
+];
 
 export function Hero() {
   const [query, setQuery] = useState("");
@@ -21,87 +44,19 @@ export function Hero() {
   };
 
   return (
-    <section className="relative min-h-[90vh] overflow-hidden">
-      <div className="absolute inset-0 z-0 bg-[radial-gradient(circle,_white_1px,_transparent_1px)] opacity-[0.04] [background-size:24px_24px]" />
-
-      <div className="absolute inset-0 z-0">
-        <div className="absolute left-1/4 top-1/4 h-[500px] w-[500px] rounded-full bg-primary/[0.04] blur-[120px]" />
-        <div className="absolute right-1/4 bottom-1/4 h-[400px] w-[400px] rounded-full bg-secondary/[0.06] blur-[100px]" />
-      </div>
-
-      <div className="relative z-10 section-padding section-width">
-        <main className="pt-16 pb-12 md:pt-24 md:pb-16">
-          <div className="flex flex-col gap-1 md:gap-2">
-            <div className="md:flex gap-6 items-center">
-              <p className="text-xs text-muted-foreground md:text-sm leading-5 max-w-[220px] md:max-w-[180px] mb-3 md:mb-0 md:text-right">
-                Your guide to verified community resources across the Cedar Valley.
-              </p>
-              <h1 className="text-5xl md:text-7xl xl:text-[9rem] font-light leading-none tracking-wider text-foreground">
-                FIND
-              </h1>
-            </div>
-
-            <div className="md:flex gap-4 items-center">
-              <h1 className="text-5xl md:text-7xl xl:text-[9rem] flex items-center font-light leading-none tracking-wider text-foreground">
-                <span>L</span>
-                <Compass
-                  className="size-10 md:size-16 xl:size-32 text-primary mx-0.5"
-                  strokeWidth={1.5}
-                />
-                <span>CAL</span>
-              </h1>
-              <p className="text-xs text-muted-foreground md:text-sm pt-4 md:pt-0 leading-5 max-w-[250px] md:max-w-[200px]">
-                Food, housing, health, employment, and crisis support — all in one place.
-              </p>
-            </div>
-
-            <div className="md:flex gap-6 items-center">
-              <h1 className="text-5xl md:text-7xl xl:text-[9rem] md:flex items-center font-light leading-none tracking-wider text-foreground">
-                <span>HELP</span>
-                <span className="hidden lg:inline-block ml-4">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="120"
-                    height="120"
-                    viewBox="0 0 24 24"
-                    className="fill-primary"
-                  >
-                    <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
-                  </svg>
-                </span>
-                <span className="inline-block lg:hidden ml-2">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="48"
-                    height="48"
-                    viewBox="0 0 24 24"
-                    className="fill-primary"
-                  >
-                    <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
-                  </svg>
-                </span>
-              </h1>
-            </div>
-          </div>
-
-          <div className="mx-auto max-w-5xl w-full mt-10 md:mt-14">
-            <div className="md:flex items-center gap-4">
-              <Separator className="hidden md:block flex-1 max-w-xs" />
-              <div className="text-xs md:text-sm text-muted-foreground whitespace-nowrap tracking-wider uppercase">
-                Cedar Falls &middot; Waterloo &middot; Cedar Valley
-              </div>
-              <div className="flex items-end gap-2 mt-3 md:mt-0">
-                <span className="text-xl md:text-3xl font-thin text-foreground tracking-wide">CEDAR</span>
-                <span className="text-2xl md:text-4xl font-bold italic text-primary">
-                  Compass
-                </span>
-              </div>
-            </div>
-          </div>
+    <section className="relative section-warm pt-20 sm:pt-40">
+      <div className="mx-auto max-w-full">
+        <div className="mx-auto flex max-w-5xl flex-col items-center justify-center space-y-4 px-5 text-center md:px-10">
+          <h1 className="max-w-4xl font-display text-4xl font-medium tracking-tight text-foreground sm:text-5xl lg:text-7xl">
+            Find local help in the Cedar Valley
+          </h1>
+          <p className="max-w-xl text-base text-muted-foreground md:text-lg">
+            Food, housing, health, employment, and crisis support, all in one place. Search community resources across Cedar Falls, Waterloo, and the broader Cedar Valley.
+          </p>
 
           <form
             onSubmit={handleSearch}
-            className="mt-10 md:mt-14 max-w-xl"
+            className="w-full max-w-xl pt-4"
           >
             <div className="flex flex-col gap-3 sm:flex-row">
               <div className="relative flex-1">
@@ -111,13 +66,13 @@ export function Hero() {
                   placeholder='Try "food pantry" or "mental health"'
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  className="h-12 rounded-xl border-border bg-card pl-11 pr-4 text-base shadow-sm"
+                  className="h-12 rounded-none border-dashed border-border bg-card pl-11 pr-4 text-base shadow-none"
                   aria-label="Search community resources"
                 />
               </div>
               <Button
                 type="submit"
-                className="h-12 gap-2 rounded-xl px-6 text-base font-semibold"
+                className="h-12 gap-2 rounded-none px-6 text-base font-semibold"
               >
                 Search
                 <ArrowRight className="h-4 w-4" />
@@ -133,7 +88,66 @@ export function Hero() {
               </a>
             </p>
           </form>
-        </main>
+
+          <div className="relative mx-auto w-full max-w-3xl overflow-hidden pt-6">
+            <div className="absolute left-0 z-10 h-full w-20 bg-gradient-to-r from-[oklch(0.9600_0.0120_75)]" />
+            <div className="absolute right-0 z-10 h-full w-20 bg-gradient-to-l from-[oklch(0.9600_0.0120_75)]" />
+
+            <div className="flex w-full flex-col gap-2">
+              <Marquee className="[--duration:45s] [--gap:0.75rem]" repeat={4}>
+                {MARQUEE_ROW_1.map((q) => (
+                  <Badge
+                    key={q}
+                    variant="outline"
+                    className="whitespace-nowrap rounded-none border-dashed border-harvest-100 bg-harvest-50 px-3 py-1.5 text-sm font-normal text-foreground/80"
+                  >
+                    {q}
+                  </Badge>
+                ))}
+              </Marquee>
+
+              <Marquee className="[--duration:50s] [--gap:0.75rem]" repeat={4} reverse>
+                {MARQUEE_ROW_2.map((q) => (
+                  <Badge
+                    key={q}
+                    variant="outline"
+                    className="whitespace-nowrap rounded-none border-dashed border-river-100 bg-river-50 px-3 py-1.5 text-sm font-normal text-foreground/80"
+                  >
+                    {q}
+                  </Badge>
+                ))}
+              </Marquee>
+
+              <Marquee className="[--duration:42s] [--gap:0.75rem]" repeat={4}>
+                {MARQUEE_ROW_3.map((q) => (
+                  <Badge
+                    key={q}
+                    variant="outline"
+                    className="whitespace-nowrap rounded-none border-dashed border-evergreen-100 bg-evergreen-50 px-3 py-1.5 text-sm font-normal text-foreground/80"
+                  >
+                    {q}
+                  </Badge>
+                ))}
+              </Marquee>
+            </div>
+          </div>
+        </div>
+
+        <div className="mx-auto max-w-5xl px-5 pb-6 pt-10 md:px-10">
+          <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+            <div className="text-xs text-muted-foreground tracking-wider uppercase">
+              Cedar Falls &middot; Waterloo &middot; Cedar Valley
+            </div>
+            <Separator orientation="vertical" className="hidden h-4 sm:block" />
+            <div className="flex items-end gap-2">
+              <Compass className="h-5 w-5 text-primary" strokeWidth={1.5} />
+              <span className="text-xl font-thin text-foreground tracking-wide">CEDAR</span>
+              <span className="text-2xl font-bold italic text-primary">
+                Compass
+              </span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

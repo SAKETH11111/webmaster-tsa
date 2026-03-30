@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Separator } from "@/components/ui/separator";
 
 export const metadata: Metadata = {
   title: "References",
@@ -9,17 +8,17 @@ export const metadata: Metadata = {
 
 const RESEARCH_SOURCES = [
   {
-    title: "211 Iowa — Community Resource Referral Service",
+    title: "211 Iowa: Community Resource Referral Service",
     url: "https://www.211iowa.org/",
     note: "Primary reference for community service navigation patterns and crisis referral workflows.",
   },
   {
-    title: "Findhelp (formerly Aunt Bertha) — Social Care Network",
+    title: "Findhelp (formerly Aunt Bertha): Social Care Network",
     url: "https://www.findhelp.org/",
     note: "UX research reference for directory search, filtering, and resource card design patterns.",
   },
   {
-    title: "PA 211 — Pennsylvania 211 Search Interface",
+    title: "PA 211: Pennsylvania 211 Search Interface",
     url: "https://search.pa211.org/",
     note: "Reference for search-first community resource navigation and filter behavior.",
   },
@@ -29,12 +28,12 @@ const RESEARCH_SOURCES = [
     note: "Official resource for crisis intervention information and messaging guidelines.",
   },
   {
-    title: "United Way Worldwide — Community Impact Model",
+    title: "United Way Worldwide: Community Impact Model",
     url: "https://www.unitedway.org/",
     note: "Reference for community impact measurement and service area organization.",
   },
   {
-    title: "WCAG 2.1 — Web Content Accessibility Guidelines",
+    title: "WCAG 2.1: Web Content Accessibility Guidelines",
     url: "https://www.w3.org/WAI/WCAG21/quickref/",
     note: "Primary reference for accessibility implementation standards.",
   },
@@ -52,7 +51,7 @@ const DESIGN_SOURCES = [
     note: "Inspiration for premium web interface patterns, typography, and spacing systems.",
   },
   {
-    title: "Linear — Product Design",
+    title: "Linear: Product Design",
     url: "https://linear.app/",
     note: "Reference for clean interface composition, card systems, and restrained motion.",
   },
@@ -62,12 +61,12 @@ const DESIGN_SOURCES = [
     note: "Foundation component primitives used as the base system, heavily customized.",
   },
   {
-    title: "21st.dev — UI Component Inspiration",
+    title: "21st.dev: UI Component Inspiration",
     url: "https://21st.dev/",
     note: "Composition and layout inspiration for hero sections and editorial cards.",
   },
   {
-    title: "Refactoring UI — Design Heuristics",
+    title: "Refactoring UI: Design Heuristics",
     url: "https://www.refactoringui.com/",
     note: "Design decision framework for spacing, typography hierarchy, and color usage.",
   },
@@ -103,12 +102,12 @@ const FONT_ATTRIBUTIONS = [
 export default function ReferencesPage() {
   return (
     <div>
-      <div className="border-b border-border bg-muted">
-        <div className="section-padding section-width py-10 md:py-14">
-          <h1 className="font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
+      <div className="border-b border-dashed border-border section-warm">
+        <div className="section-padding section-width py-12 md:py-16">
+          <h1 className="font-display text-3xl font-medium tracking-tight text-foreground md:text-5xl">
             References & Disclosure
           </h1>
-          <p className="mt-3 max-w-xl text-lg text-muted-foreground">
+          <p className="mt-3 max-w-xl text-base text-muted-foreground md:text-lg">
             Full citations, attributions, and technical documentation for Cedar
             Compass.
           </p>
@@ -118,7 +117,7 @@ export default function ReferencesPage() {
       <div className="section-padding section-width py-10 md:py-14">
         <div className="reading-width">
           <section>
-            <h2 className="font-display text-xl font-semibold text-foreground">
+            <h2 className="font-display text-xl font-medium text-foreground">
               Research & Factual Sources
             </h2>
             <p className="mt-2 text-sm text-muted-foreground">
@@ -129,13 +128,13 @@ export default function ReferencesPage() {
               {RESEARCH_SOURCES.map((source) => (
                 <div
                   key={source.title}
-                  className="rounded-lg border border-border bg-card p-4"
+                  className="border border-dashed border-border bg-card p-4"
                 >
                   <a
                     href={source.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm font-semibold text-primary hover:text-primary/80 hover:underline"
+                    className="text-sm font-medium text-primary hover:text-primary/80 hover:underline"
                   >
                     {source.title}
                   </a>
@@ -148,10 +147,10 @@ export default function ReferencesPage() {
             </div>
           </section>
 
-          <Separator className="my-10" />
+          <div className="my-10 border-t border-dashed border-border" />
 
           <section>
-            <h2 className="font-display text-xl font-semibold text-foreground">
+            <h2 className="font-display text-xl font-medium text-foreground">
               Design & UX References
             </h2>
             <p className="mt-2 text-sm text-muted-foreground">
@@ -162,13 +161,13 @@ export default function ReferencesPage() {
               {DESIGN_SOURCES.map((source) => (
                 <div
                   key={source.title}
-                  className="rounded-lg border border-border bg-card p-4"
+                  className="border border-dashed border-border bg-card p-4"
                 >
                   <a
                     href={source.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm font-semibold text-primary hover:text-primary/80 hover:underline"
+                    className="text-sm font-medium text-primary hover:text-primary/80 hover:underline"
                   >
                     {source.title}
                   </a>
@@ -178,31 +177,31 @@ export default function ReferencesPage() {
             </div>
           </section>
 
-          <Separator className="my-10" />
+          <div className="my-10 border-t border-dashed border-border" />
 
           <section>
-            <h2 className="font-display text-xl font-semibold text-foreground">
+            <h2 className="font-display text-xl font-medium text-foreground">
               Technical Stack Disclosure
             </h2>
             <p className="mt-2 text-sm text-muted-foreground">
               Open-source frameworks, libraries, and services used in this
               project.
             </p>
-            <div className="mt-6 overflow-hidden rounded-lg border border-border">
+            <div className="mt-6 overflow-hidden border border-dashed border-border">
               <table className="w-full text-sm">
                 <thead>
-                  <tr className="border-b border-border bg-muted">
-                    <th className="px-4 py-2.5 text-left font-semibold text-foreground">
+                  <tr className="border-b border-dashed border-border section-warm">
+                    <th className="px-4 py-2.5 text-left font-medium text-foreground">
                       Technology
                     </th>
-                    <th className="px-4 py-2.5 text-left font-semibold text-foreground">
+                    <th className="px-4 py-2.5 text-left font-medium text-foreground">
                       License
                     </th>
                   </tr>
                 </thead>
                 <tbody>
                   {TECH_STACK.map((tech) => (
-                    <tr key={tech.name} className="border-b border-border last:border-0">
+                    <tr key={tech.name} className="border-b border-dashed border-border last:border-0">
                       <td className="px-4 py-2.5">
                         <a
                           href={tech.url}
@@ -223,23 +222,23 @@ export default function ReferencesPage() {
             </div>
           </section>
 
-          <Separator className="my-10" />
+          <div className="my-10 border-t border-dashed border-border" />
 
           <section>
-            <h2 className="font-display text-xl font-semibold text-foreground">
+            <h2 className="font-display text-xl font-medium text-foreground">
               Font Attributions
             </h2>
             <div className="mt-6 space-y-4">
               {FONT_ATTRIBUTIONS.map((font) => (
                 <div
                   key={font.name}
-                  className="rounded-lg border border-border bg-card p-4"
+                  className="border border-dashed border-border bg-card p-4"
                 >
                   <a
                     href={font.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm font-semibold text-primary hover:underline"
+                    className="text-sm font-medium text-primary hover:underline"
                   >
                     {font.name}
                   </a>
@@ -251,19 +250,19 @@ export default function ReferencesPage() {
             </div>
           </section>
 
-          <Separator className="my-10" />
+          <div className="my-10 border-t border-dashed border-border" />
 
           <section>
-            <h2 className="font-display text-xl font-semibold text-foreground">
+            <h2 className="font-display text-xl font-medium text-foreground">
               Originality Statement
             </h2>
-            <div className="mt-4 rounded-lg border border-border bg-muted p-5">
+            <div className="mt-4 border border-dashed border-border section-warm p-5">
               <p className="text-sm leading-relaxed text-muted-foreground">
                 This website was designed and built entirely by the team. No
                 pre-built website templates, themes, or starter kits were used.
                 The visual design, information architecture, content, and code
                 are original work. shadcn/ui was used as a component primitive
-                library and was heavily customized — it is not a template or
+                library and was heavily customized; it is not a template or
                 theme. All third-party assets remain the property of their
                 respective owners and are used in accordance with their
                 licenses.
@@ -271,10 +270,10 @@ export default function ReferencesPage() {
             </div>
           </section>
 
-          <Separator className="my-10" />
+          <div className="my-10 border-t border-dashed border-border" />
 
           <section>
-            <h2 className="font-display text-xl font-semibold text-foreground">
+            <h2 className="font-display text-xl font-medium text-foreground">
               Competition Documents
             </h2>
             <p className="mt-2 text-sm text-muted-foreground">
@@ -282,12 +281,12 @@ export default function ReferencesPage() {
               event.
             </p>
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
-              <div className="flex items-center gap-3 rounded-lg border border-dashed border-border bg-muted p-4">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-xs font-bold text-primary">
+              <div className="flex items-center gap-3 border border-dashed border-border p-4">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-dashed border-primary/30 bg-primary/5 text-xs font-bold text-primary">
                   PDF
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-foreground">
+                  <p className="text-sm font-medium text-foreground">
                     Copyright Checklist
                   </p>
                   <p className="text-xs text-muted-foreground/60">
@@ -295,12 +294,12 @@ export default function ReferencesPage() {
                   </p>
                 </div>
               </div>
-              <div className="flex items-center gap-3 rounded-lg border border-dashed border-border bg-muted p-4">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-xs font-bold text-primary">
+              <div className="flex items-center gap-3 border border-dashed border-border p-4">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-dashed border-primary/30 bg-primary/5 text-xs font-bold text-primary">
                   PDF
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-foreground">
+                  <p className="text-sm font-medium text-foreground">
                     Work Log
                   </p>
                   <p className="text-xs text-muted-foreground/60">
@@ -311,13 +310,13 @@ export default function ReferencesPage() {
             </div>
           </section>
 
-          <Separator className="my-10" />
+          <div className="my-10 border-t border-dashed border-border" />
 
           <section>
-            <h2 className="font-display text-xl font-semibold text-foreground">
+            <h2 className="font-display text-xl font-medium text-foreground">
               Content Disclaimer
             </h2>
-            <div className="mt-4 rounded-lg border border-border bg-muted p-5">
+            <div className="mt-4 border border-dashed border-border section-warm p-5">
               <p className="text-sm leading-relaxed text-muted-foreground">
                 Cedar Compass is a student-built educational project created for
                 the TSA Webmaster competition. While resource information has

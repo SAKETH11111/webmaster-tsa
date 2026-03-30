@@ -113,11 +113,9 @@ export function SubmitForm() {
 
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center rounded-xl border border-evergreen-100 bg-evergreen-50 px-6 py-16 text-center">
-        <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-evergreen-600">
-          <CheckCircle2 className="h-7 w-7 text-white" />
-        </div>
-        <h2 className="mb-2 font-display text-2xl font-semibold text-foreground">
+      <div className="flex flex-col items-center border border-dashed border-evergreen-100 bg-evergreen-50 px-6 py-16 text-center">
+        <CheckCircle2 className="mb-4 size-12 text-evergreen-600" strokeWidth={1.5} />
+        <h2 className="mb-2 font-display text-2xl font-medium text-foreground">
           Thank you for your submission
         </h2>
         <p className="mb-8 max-w-md text-muted-foreground">
@@ -126,13 +124,13 @@ export function SubmitForm() {
         </p>
         <div className="flex flex-wrap items-center gap-3">
           <Link href="/directory">
-            <Button className="gap-2 rounded-xl">
+            <Button className="gap-2 rounded-none">
               Browse the directory
               <ArrowRight className="h-4 w-4" />
             </Button>
           </Link>
           <Link href="/about#methodology">
-            <Button variant="outline" className="rounded-xl">
+            <Button variant="outline" className="rounded-none border-dashed">
               Learn about our review process
             </Button>
           </Link>
@@ -143,11 +141,11 @@ export function SubmitForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-8" noValidate>
-      <div className="rounded-xl border border-error-700/10 bg-error-50 p-4">
+      <div className="border border-dashed border-error-700/20 bg-[hsl(4_50%_96%)] p-4">
         <div className="flex items-start gap-3">
           <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-error-700" />
           <div>
-            <p className="text-sm font-semibold text-foreground">
+            <p className="text-sm font-medium text-foreground">
               This form is not for emergencies.
             </p>
             <p className="mt-0.5 text-sm text-muted-foreground">
@@ -177,7 +175,7 @@ export function SubmitForm() {
       />
 
       <fieldset className="space-y-5">
-        <legend className="mb-4 text-lg font-semibold text-foreground">
+        <legend className="mb-4 text-lg font-medium text-foreground">
           Resource information
         </legend>
 
@@ -186,7 +184,7 @@ export function SubmitForm() {
             value={data.name}
             onChange={(e) => updateField("name", e.target.value)}
             placeholder="e.g. Cedar Valley Food Pantry"
-            className="rounded-lg"
+            className="rounded-none border-dashed"
             aria-invalid={!!errors.name}
             aria-describedby={errors.name ? "error-name" : undefined}
           />
@@ -198,7 +196,7 @@ export function SubmitForm() {
             onValueChange={(v) => updateField("category", v ?? "")}
           >
             <SelectTrigger
-              className="rounded-lg"
+              className="rounded-none border-dashed"
               aria-invalid={!!errors.category}
             >
               <SelectValue placeholder="Select a category" />
@@ -218,7 +216,7 @@ export function SubmitForm() {
             value={data.summary}
             onChange={(e) => updateField("summary", e.target.value)}
             placeholder="Describe what this resource provides and who it serves."
-            className="min-h-[100px] rounded-lg"
+            className="min-h-[100px] rounded-none border-dashed"
             aria-invalid={!!errors.summary}
             aria-describedby={errors.summary ? "error-summary" : undefined}
           />
@@ -229,7 +227,7 @@ export function SubmitForm() {
             value={data.services}
             onChange={(e) => updateField("services", e.target.value)}
             placeholder="e.g. Food pantry, meal delivery, nutrition counseling"
-            className="min-h-[80px] rounded-lg"
+            className="min-h-[80px] rounded-none border-dashed"
             aria-invalid={!!errors.services}
           />
           <p className="mt-1 text-xs text-muted-foreground/60">
@@ -243,7 +241,7 @@ export function SubmitForm() {
               value={data.city || undefined}
               onValueChange={(v) => updateField("city", v ?? "")}
             >
-              <SelectTrigger className="rounded-lg" aria-invalid={!!errors.city}>
+              <SelectTrigger className="rounded-none border-dashed" aria-invalid={!!errors.city}>
                 <SelectValue placeholder="Select a city" />
               </SelectTrigger>
               <SelectContent>
@@ -262,7 +260,7 @@ export function SubmitForm() {
               value={data.phone}
               onChange={(e) => updateField("phone", e.target.value)}
               placeholder="(319) 555-0100"
-              className="rounded-lg"
+              className="rounded-none border-dashed"
               aria-invalid={!!errors.phone}
             />
           </Field>
@@ -274,7 +272,7 @@ export function SubmitForm() {
               value={data.address}
               onChange={(e) => updateField("address", e.target.value)}
               placeholder="Street address (if applicable)"
-              className="rounded-lg"
+              className="rounded-none border-dashed"
             />
           </Field>
 
@@ -284,14 +282,14 @@ export function SubmitForm() {
               value={data.website}
               onChange={(e) => updateField("website", e.target.value)}
               placeholder="https://..."
-              className="rounded-lg"
+              className="rounded-none border-dashed"
             />
           </Field>
         </div>
       </fieldset>
 
-      <fieldset className="space-y-5 border-t border-border pt-8">
-        <legend className="mb-4 text-lg font-semibold text-foreground">
+      <fieldset className="space-y-5 border-t border-dashed border-border pt-8">
+        <legend className="mb-4 text-lg font-medium text-foreground">
           Your information
         </legend>
         <p className="!mt-0 text-sm text-muted-foreground">
@@ -303,7 +301,7 @@ export function SubmitForm() {
             <Input
               value={data.submitterName}
               onChange={(e) => updateField("submitterName", e.target.value)}
-              className="rounded-lg"
+              className="rounded-none border-dashed"
               aria-invalid={!!errors.submitterName}
             />
           </Field>
@@ -313,20 +311,20 @@ export function SubmitForm() {
               type="email"
               value={data.submitterEmail}
               onChange={(e) => updateField("submitterEmail", e.target.value)}
-              className="rounded-lg"
+              className="rounded-none border-dashed"
               aria-invalid={!!errors.submitterEmail}
             />
           </Field>
         </div>
       </fieldset>
 
-      <div className="border-t border-border pt-6">
+      <div className="border-t border-dashed border-border pt-6">
         <label className="flex items-start gap-3">
           <input
             type="checkbox"
             checked={data.confirmed}
             onChange={(e) => updateField("confirmed", e.target.checked)}
-            className="mt-1 h-4 w-4 rounded border-border text-primary focus:ring-ring"
+            className="mt-1 h-4 w-4 border-dashed border-border text-primary focus:ring-ring"
           />
           <span className="text-sm text-muted-foreground">
             I confirm that the information provided is accurate to the best of
@@ -339,7 +337,7 @@ export function SubmitForm() {
       </div>
 
       {status === "error" && (
-        <div className="rounded-lg border border-error-700/10 bg-error-50 p-4 text-sm text-error-700">
+        <div className="border border-dashed border-error-700/20 bg-[hsl(4_50%_96%)] p-4 text-sm text-error-700">
           Something went wrong. Please try again or contact us directly.
         </div>
       )}
@@ -347,7 +345,7 @@ export function SubmitForm() {
       <Button
         type="submit"
         disabled={status === "submitting"}
-        className="h-12 w-full gap-2 rounded-xl text-base font-semibold disabled:opacity-60 sm:w-auto sm:px-8"
+        className="h-12 w-full gap-2 rounded-none text-base font-semibold disabled:opacity-60 sm:w-auto sm:px-8"
       >
         {status === "submitting" ? (
           <>

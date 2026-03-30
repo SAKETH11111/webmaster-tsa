@@ -2,25 +2,24 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, MapPin, Shield, Eye, Users, Accessibility } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Separator } from "@/components/ui/separator";
 import { RESOURCES } from "@/content/resources";
 import { CATEGORIES } from "@/content/taxonomy";
 
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn about Cedar Compass — our mission, service area, methodology, and commitment to accessibility.",
+    "Learn about Cedar Compass: our mission, service area, methodology, and commitment to accessibility.",
 };
 
 export default function AboutPage() {
   return (
     <div>
-      <div className="border-b border-border bg-muted">
-        <div className="section-padding section-width py-10 md:py-14">
-          <h1 className="font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
+      <div className="border-b border-dashed border-border section-warm">
+        <div className="section-padding section-width py-12 md:py-16">
+          <h1 className="font-display text-3xl font-medium tracking-tight text-foreground md:text-5xl">
             About Cedar Compass
           </h1>
-          <p className="mt-3 max-w-xl text-lg text-muted-foreground">
+          <p className="mt-3 max-w-xl text-base text-muted-foreground md:text-lg">
             A transparent look at how this project works, who it serves, and why
             it was built.
           </p>
@@ -31,11 +30,9 @@ export default function AboutPage() {
         <div className="reading-width space-y-0">
           <section>
             <div className="flex items-start gap-4">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">
-                <Eye className="h-5 w-5 text-primary" />
-              </div>
+              <Eye className="mt-1 size-8 shrink-0 text-foreground/60" strokeWidth={1.5} />
               <div>
-                <h2 className="font-display text-2xl font-semibold tracking-tight text-foreground">
+                <h2 className="font-display text-2xl font-medium tracking-tight text-foreground">
                   Our Mission
                 </h2>
               </div>
@@ -45,7 +42,7 @@ export default function AboutPage() {
                 Cedar Compass exists to make it easier for Cedar Valley residents
                 to find the support they need. Whether someone is looking for
                 food assistance, housing help, health care, or crisis support,
-                this directory connects them to real, local resources — quickly,
+                this directory connects them to real, local resources, quickly,
                 clearly, and without barriers.
               </p>
               <p>
@@ -57,15 +54,13 @@ export default function AboutPage() {
             </div>
           </section>
 
-          <Separator className="my-12" />
+          <div className="my-12 border-t border-dashed border-border" />
 
           <section id="service-area">
             <div className="flex items-start gap-4">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-harvest-50">
-                <MapPin className="h-5 w-5 text-harvest-500" />
-              </div>
+              <MapPin className="mt-1 size-8 shrink-0 text-harvest-500" strokeWidth={1.5} />
               <div>
-                <h2 className="font-display text-2xl font-semibold tracking-tight text-foreground">
+                <h2 className="font-display text-2xl font-medium tracking-tight text-foreground">
                   Service Area
                 </h2>
               </div>
@@ -76,9 +71,9 @@ export default function AboutPage() {
                 region of northeast Iowa, including:
               </p>
               <ul className="ml-5 list-disc space-y-1">
-                <li><strong className="text-foreground">Cedar Falls</strong> — our home base</li>
-                <li><strong className="text-foreground">Waterloo</strong> — our neighboring city</li>
-                <li><strong className="text-foreground">Black Hawk County</strong> — the broader county area</li>
+                <li><strong className="text-foreground">Cedar Falls</strong>, our home base</li>
+                <li><strong className="text-foreground">Waterloo</strong>, our neighboring city</li>
+                <li><strong className="text-foreground">Black Hawk County</strong>, the broader county area</li>
                 <li>Surrounding communities including Evansdale, Hudson, and Waverly</li>
               </ul>
               <p>
@@ -89,15 +84,13 @@ export default function AboutPage() {
             </div>
           </section>
 
-          <Separator className="my-12" />
+          <div className="my-12 border-t border-dashed border-border" />
 
           <section id="methodology">
             <div className="flex items-start gap-4">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-evergreen-50">
-                <Shield className="h-5 w-5 text-evergreen-600" />
-              </div>
+              <Shield className="mt-1 size-8 shrink-0 text-evergreen-600" strokeWidth={1.5} />
               <div>
-                <h2 className="font-display text-2xl font-semibold tracking-tight text-foreground">
+                <h2 className="font-display text-2xl font-medium tracking-tight text-foreground">
                   How Resources Are Reviewed
                 </h2>
               </div>
@@ -129,15 +122,13 @@ export default function AboutPage() {
             </div>
           </section>
 
-          <Separator className="my-12" />
+          <div className="my-12 border-t border-dashed border-border" />
 
           <section id="accessibility">
             <div className="flex items-start gap-4">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-clay-50">
-                <Accessibility className="h-5 w-5 text-clay-500" />
-              </div>
+              <Accessibility className="mt-1 size-8 shrink-0 text-clay-500" strokeWidth={1.5} />
               <div>
-                <h2 className="font-display text-2xl font-semibold tracking-tight text-foreground">
+                <h2 className="font-display text-2xl font-medium tracking-tight text-foreground">
                   Accessibility Commitment
                 </h2>
               </div>
@@ -165,15 +156,13 @@ export default function AboutPage() {
             </div>
           </section>
 
-          <Separator className="my-12" />
+          <div className="my-12 border-t border-dashed border-border" />
 
           <section>
             <div className="flex items-start gap-4">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">
-                <Users className="h-5 w-5 text-primary" />
-              </div>
+              <Users className="mt-1 size-8 shrink-0 text-foreground/60" strokeWidth={1.5} />
               <div>
-                <h2 className="font-display text-2xl font-semibold tracking-tight text-foreground">
+                <h2 className="font-display text-2xl font-medium tracking-tight text-foreground">
                   About This Project
                 </h2>
               </div>
@@ -190,7 +179,7 @@ export default function AboutPage() {
               </p>
               <p>
                 Rather than building a generic directory, we set out to create
-                something that could genuinely help people in our community — a
+                something that could genuinely help people in our community: a
                 resource navigator that respects the urgency and sensitivity of
                 the situations people face when seeking support.
               </p>
@@ -212,7 +201,7 @@ export default function AboutPage() {
 
           <div className="mt-12 text-center">
             <Link href="/directory">
-              <Button className="gap-2 rounded-xl">
+              <Button className="gap-2 rounded-none">
                 Explore the directory
                 <ArrowRight className="h-4 w-4" />
               </Button>

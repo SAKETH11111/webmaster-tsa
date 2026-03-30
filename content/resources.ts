@@ -4,6 +4,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "211-iowa",
     name: "211 Iowa",
+    logoUrl: "https://www.google.com/s2/favicons?domain=211iowa.org&sz=128",
     primaryCategory: "Education & Community",
     secondaryCategories: ["Housing & Shelter", "Food Assistance"],
     city: "Cedar Falls",
@@ -30,6 +31,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "northeast-iowa-food-bank",
     name: "Northeast Iowa Food Bank",
+    logoUrl: "https://www.google.com/s2/favicons?domain=northeastiowafoodbank.org&sz=128",
     primaryCategory: "Food Assistance",
     city: "Waterloo",
     serviceArea: ["Waterloo", "Cedar Falls", "Black Hawk County", "Cedar Valley"],
@@ -60,6 +62,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "peoples-community-health-clinic",
     name: "Peoples Community Health Clinic",
+    logoUrl: "https://www.google.com/s2/favicons?domain=pchciowa.org&sz=128",
     primaryCategory: "Health & Medical",
     city: "Waterloo",
     serviceArea: ["Waterloo", "Cedar Falls", "Black Hawk County"],
@@ -91,6 +94,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "cedar-valley-friends-of-the-family",
     name: "Cedar Valley Friends of the Family",
+    logoUrl: "https://www.google.com/s2/favicons?domain=cvfof.org&sz=128",
     primaryCategory: "Domestic Violence & Safety",
     secondaryCategories: ["Mental Health & Crisis"],
     city: "Waterloo",
@@ -120,6 +124,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "house-of-hope",
     name: "House of Hope",
+    logoUrl: "https://www.google.com/s2/favicons?domain=thehouseofhope.org&sz=128",
     primaryCategory: "Housing & Shelter",
     city: "Waterloo",
     serviceArea: ["Waterloo", "Cedar Falls", "Black Hawk County"],
@@ -149,6 +154,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "black-hawk-grundy-mental-health",
     name: "Black Hawk-Grundy Mental Health Center",
+    logoUrl: "https://www.google.com/s2/favicons?domain=bhgmhc.org&sz=128",
     primaryCategory: "Mental Health & Crisis",
     city: "Waterloo",
     serviceArea: ["Waterloo", "Cedar Falls", "Black Hawk County"],
@@ -179,6 +185,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "cedar-falls-public-library",
     name: "Cedar Falls Public Library",
+    logoUrl: "https://www.google.com/s2/favicons?domain=cedarfallslibrary.org&sz=128",
     primaryCategory: "Education & Community",
     city: "Cedar Falls",
     serviceArea: ["Cedar Falls"],
@@ -207,6 +214,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "met-transit",
     name: "MET Transit",
+    logoUrl: "https://www.google.com/s2/favicons?domain=mettransit.org&sz=128",
     primaryCategory: "Transportation",
     city: "Waterloo",
     serviceArea: ["Waterloo", "Cedar Falls", "Evansdale"],
@@ -233,7 +241,8 @@ export const RESOURCES: Resource[] = [
   },
   {
     id: "iowa-legal-aid",
-    name: "Iowa Legal Aid — Waterloo Office",
+    name: "Iowa Legal Aid, Waterloo Office",
+    logoUrl: "https://www.google.com/s2/favicons?domain=iowalegalaid.org&sz=128",
     primaryCategory: "Education & Community",
     secondaryCategories: ["Housing & Shelter", "Family & Child Support"],
     city: "Waterloo",
@@ -261,6 +270,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "hawkeye-community-action-program",
     name: "HACAP (Hawkeye Community Action Program)",
+    logoUrl: "https://www.google.com/s2/favicons?domain=hacap.org&sz=128",
     primaryCategory: "Employment & Financial Help",
     secondaryCategories: ["Food Assistance", "Housing & Shelter"],
     city: "Waterloo",
@@ -290,6 +300,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "cedar-valley-united-way",
     name: "Cedar Valley United Way",
+    logoUrl: "https://www.google.com/s2/favicons?domain=cedarvalleyunitedway.org&sz=128",
     primaryCategory: "Education & Community",
     secondaryCategories: ["Employment & Financial Help"],
     city: "Waterloo",
@@ -314,6 +325,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "operation-threshold",
     name: "Operation Threshold",
+    logoUrl: "https://www.google.com/s2/favicons?domain=operationthreshold.org&sz=128",
     primaryCategory: "Housing & Shelter",
     secondaryCategories: ["Employment & Financial Help"],
     city: "Waterloo",
@@ -343,7 +355,8 @@ export const RESOURCES: Resource[] = [
   },
   {
     id: "allen-hospital-unitypoint",
-    name: "Allen Hospital — UnityPoint Health",
+    name: "Allen Hospital, UnityPoint Health",
+    logoUrl: "https://www.google.com/s2/favicons?domain=unitypoint.org&sz=128",
     primaryCategory: "Health & Medical",
     city: "Waterloo",
     serviceArea: ["Waterloo", "Cedar Falls", "Black Hawk County", "Cedar Valley"],
@@ -371,7 +384,8 @@ export const RESOURCES: Resource[] = [
   },
   {
     id: "cedar-valley-salvation-army",
-    name: "Salvation Army — Cedar Valley",
+    name: "Salvation Army, Cedar Valley",
+    logoUrl: "https://www.google.com/s2/favicons?domain=salvationarmy.org&sz=128",
     primaryCategory: "Food Assistance",
     secondaryCategories: ["Housing & Shelter", "Employment & Financial Help"],
     city: "Waterloo",
@@ -402,6 +416,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "exceptional-persons-inc",
     name: "Exceptional Persons, Inc.",
+    logoUrl: "https://www.google.com/s2/favicons?domain=exceptionalperso.org&sz=128",
     primaryCategory: "Seniors & Disability",
     secondaryCategories: ["Employment & Financial Help"],
     city: "Waterloo",
@@ -429,6 +444,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "cedar-bend-humboldt-family-ymca",
     name: "Cedar Valley Family YMCA",
+    logoUrl: "https://www.google.com/s2/favicons?domain=cedarvalleyymca.org&sz=128",
     primaryCategory: "Family & Child Support",
     secondaryCategories: ["Health & Medical"],
     city: "Waterloo",
@@ -456,6 +472,7 @@ export const RESOURCES: Resource[] = [
   {
     id: "crisis-intervention-988",
     name: "988 Suicide & Crisis Lifeline",
+    logoUrl: "https://www.google.com/s2/favicons?domain=988lifeline.org&sz=128",
     primaryCategory: "Mental Health & Crisis",
     city: "Cedar Falls",
     serviceArea: ["Cedar Valley", "Black Hawk County"],
@@ -479,7 +496,8 @@ export const RESOURCES: Resource[] = [
   },
   {
     id: "community-health-center-cedar-falls",
-    name: "Sartori Memorial Hospital — UnityPoint Health",
+    name: "Sartori Memorial Hospital, UnityPoint Health",
+    logoUrl: "https://www.google.com/s2/favicons?domain=unitypoint.org&sz=128",
     primaryCategory: "Health & Medical",
     city: "Cedar Falls",
     serviceArea: ["Cedar Falls", "Black Hawk County"],
@@ -506,7 +524,8 @@ export const RESOURCES: Resource[] = [
   },
   {
     id: "cedar-falls-community-school-nutrition",
-    name: "Cedar Falls Schools — Free & Reduced Meals",
+    name: "Cedar Falls Schools, Free & Reduced Meals",
+    logoUrl: "https://www.google.com/s2/favicons?domain=cfschools.org&sz=128",
     primaryCategory: "Food Assistance",
     secondaryCategories: ["Family & Child Support"],
     city: "Cedar Falls",
@@ -532,7 +551,8 @@ export const RESOURCES: Resource[] = [
   },
   {
     id: "iowa-workforce-development-waterloo",
-    name: "Iowa Workforce Development — Waterloo",
+    name: "Iowa Workforce Development, Waterloo",
+    logoUrl: "https://www.google.com/s2/favicons?domain=iowaworkforcedevelopment.gov&sz=128",
     primaryCategory: "Employment & Financial Help",
     city: "Waterloo",
     serviceArea: ["Waterloo", "Cedar Falls", "Black Hawk County", "Cedar Valley"],

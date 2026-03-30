@@ -5,16 +5,12 @@ export function CrisisBlock() {
   return (
     <section
       id="crisis"
-      className="border-t border-destructive/10 bg-[hsl(4_50%_96%)]"
+      className="border-t border-dashed border-border bg-[hsl(4_50%_96%)]"
     >
       <div className="section-padding section-width py-14 md:py-16">
         <div className="mx-auto max-w-3xl text-center">
-          <div className="mb-4 flex justify-center">
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-error-700/10">
-              <Phone className="h-5 w-5 text-error-700" />
-            </div>
-          </div>
-          <h2 className="font-display text-2xl font-semibold text-neutral-950 md:text-3xl">
+          <Phone className="mx-auto mb-4 size-10 text-error-700/70" strokeWidth={1.5} />
+          <h2 className="font-display text-2xl font-medium text-neutral-950 md:text-3xl">
             Need immediate help?
           </h2>
           <p className="mt-2 text-neutral-700">
@@ -22,20 +18,20 @@ export function CrisisBlock() {
           </p>
         </div>
 
-        <div className="mx-auto mt-8 grid max-w-2xl gap-3 sm:grid-cols-3">
+        <div className="mx-auto mt-8 grid max-w-2xl grid-cols-1 divide-dashed divide-border border border-dashed border-border sm:grid-cols-3 sm:divide-x">
           {CRISIS_CONTACTS.map((contact) => (
             <a
               key={contact.label}
               href={contact.href}
-              className="flex flex-col items-center rounded-xl border border-error-700/10 bg-card p-5 text-center transition-colors hover:border-error-700/20"
+              className="flex flex-col items-center border-b border-dashed border-border px-5 py-6 text-center transition-colors hover:bg-white/60 sm:border-b-0"
             >
-              <span className="mb-2 flex h-12 w-12 items-center justify-center rounded-full bg-error-700 text-lg font-bold text-white">
+              <span className="mb-2 flex h-12 w-12 items-center justify-center border border-dashed border-error-700/30 text-lg font-bold text-error-700">
                 {contact.label}
               </span>
-              <span className="text-sm font-semibold text-card-foreground">
+              <span className="text-sm font-semibold text-foreground">
                 {contact.action}
               </span>
-              <span className="mt-1 text-xs leading-relaxed text-zinc-400">
+              <span className="mt-1 text-xs leading-relaxed text-muted-foreground">
                 {contact.detail}
               </span>
             </a>

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
-import { Menu, Compass } from "lucide-react";
+import { Menu } from "lucide-react";
 import {
   Sheet,
   SheetContent,
@@ -29,18 +29,15 @@ export function Header() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-50 w-full border-b bg-card/95 backdrop-blur-sm transition-shadow duration-200",
+        "sticky top-0 z-50 w-full border-b border-dashed bg-background/95 backdrop-blur-sm transition-shadow duration-200",
         scrolled ? "border-border shadow-sm" : "border-transparent"
       )}
     >
       <div className="section-padding section-width flex h-16 items-center justify-between md:h-[68px]">
         <Link
           href="/"
-          className="flex items-center gap-2.5 transition-opacity hover:opacity-80"
+          className="transition-opacity hover:opacity-80"
         >
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
-            <Compass className="h-4.5 w-4.5 text-primary-foreground" />
-          </div>
           <span className="font-display text-lg font-semibold tracking-tight text-foreground">
             Cedar Compass
           </span>
@@ -55,7 +52,7 @@ export function Header() {
                 "rounded-md px-3 py-2 text-sm font-medium transition-colors",
                 pathname === item.href
                   ? "bg-accent text-accent-foreground"
-                  : "text-muted-foreground hover:bg-muted hover:text-foreground"
+                  : "text-muted-foreground hover:text-foreground"
               )}
             >
               {item.label}
@@ -79,9 +76,9 @@ export function Header() {
             >
               <Menu className="h-5 w-5" />
             </SheetTrigger>
-            <SheetContent side="right" className="w-[300px] bg-card p-0">
+            <SheetContent side="right" className="w-[300px] bg-background p-0">
               <SheetTitle className="sr-only">Navigation menu</SheetTitle>
-              <div className="flex h-16 items-center border-b border-border px-5">
+              <div className="flex h-16 items-center border-b border-dashed border-border px-5">
                 <span className="font-display text-lg font-semibold text-foreground">
                   Menu
                 </span>
@@ -96,7 +93,7 @@ export function Header() {
                       "rounded-lg px-4 py-3 text-base font-medium transition-colors",
                       pathname === item.href
                         ? "bg-accent text-accent-foreground"
-                        : "text-muted-foreground hover:bg-muted hover:text-foreground"
+                        : "text-muted-foreground hover:text-foreground"
                     )}
                   >
                     {item.label}

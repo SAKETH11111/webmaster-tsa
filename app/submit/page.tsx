@@ -10,12 +10,12 @@ export const metadata: Metadata = {
 export default function SubmitPage() {
   return (
     <div>
-      <div className="border-b border-border bg-muted">
-        <div className="section-padding section-width py-10 md:py-14">
-          <h1 className="font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
+      <div className="border-b border-dashed border-border section-warm">
+        <div className="section-padding section-width py-12 md:py-16">
+          <h1 className="font-display text-3xl font-medium tracking-tight text-foreground md:text-5xl">
             Submit a Resource
           </h1>
-          <p className="mt-3 max-w-xl text-lg text-muted-foreground">
+          <p className="mt-3 max-w-xl text-base text-muted-foreground md:text-lg">
             Know a Cedar Valley resource that should be in our directory? Tell us
             about it. All submissions are reviewed before being added.
           </p>

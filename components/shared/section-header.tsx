@@ -6,6 +6,7 @@ interface SectionHeaderProps {
   description?: string;
   align?: "left" | "center";
   className?: string;
+  large?: boolean;
 }
 
 export function SectionHeader({
@@ -14,6 +15,7 @@ export function SectionHeader({
   description,
   align = "center",
   className,
+  large = false,
 }: SectionHeaderProps) {
   return (
     <div
@@ -28,14 +30,21 @@ export function SectionHeader({
           {eyebrow}
         </p>
       )}
-      <h2 className="font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
+      <h2
+        className={cn(
+          "font-display tracking-tight text-foreground",
+          large
+            ? "text-4xl font-medium sm:text-5xl lg:text-6xl"
+            : "text-3xl font-medium md:text-4xl"
+        )}
+      >
         {title}
       </h2>
       {description && (
         <p
           className={cn(
-            "mt-4 text-lg text-muted-foreground",
-            align === "center" && "mx-auto max-w-2xl"
+            "mt-4 text-base text-muted-foreground md:text-lg",
+            align === "center" && "mx-auto max-w-xl"
           )}
         >
           {description}

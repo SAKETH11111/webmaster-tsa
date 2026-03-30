@@ -7,9 +7,9 @@ export const GUIDES: Guide[] = [
     summary:
       "Asking for help can feel overwhelming. Here's how to take the first step with confidence.",
     icon: "MessageCircle",
-    content: `Reaching out for support is one of the hardest steps — and one of the most important. If you're reading this, you're already doing something brave.
+    content: `Reaching out for support is one of the hardest steps, and one of the most important. If you're reading this, you're already doing something brave.
 
-**You deserve help.** Community resources exist specifically for moments like this. Using them isn't a sign of failure — it's how communities are designed to work.
+**You deserve help.** Community resources exist specifically for moments like this. Using them isn't a sign of failure; it's how communities are designed to work.
 
 ### Start with what you need most
 
@@ -22,7 +22,7 @@ A clear, specific request helps the person on the other end connect you to the r
 
 ### You don't have to have everything figured out
 
-Many services — like 211 Iowa — are designed to help you figure out what's available. You can call with a general need and they'll help you narrow it down. You don't need to know the exact program name or eligibility rules.
+Many services, like 211 Iowa, are designed to help you figure out what's available. You can call with a general need and they'll help you narrow it down. You don't need to know the exact program name or eligibility rules.
 
 ### What to expect when you call
 
@@ -44,15 +44,15 @@ If you're calling on behalf of a family member, friend, or neighbor, let the ser
     summary:
       "Having a few things ready can make your call shorter and more productive.",
     icon: "ClipboardList",
-    content: `A little preparation goes a long way when reaching out to a community resource. You don't need everything on this list — but having even a few items ready can help the conversation go smoothly.
+    content: `A little preparation goes a long way when reaching out to a community resource. You don't need everything on this list, but having even a few items ready can help the conversation go smoothly.
 
 ### Documents that often help
 
-- **Photo ID** — a driver's license, state ID, or passport
-- **Proof of income** — recent pay stubs, tax return, or benefit letter
-- **Proof of address** — a utility bill, lease, or piece of mail with your name and address
-- **Insurance card** — if you have one; many services help people without insurance
-- **Social Security card or number** — for certain benefit programs
+- **Photo ID**: a driver's license, state ID, or passport
+- **Proof of income**: recent pay stubs, tax return, or benefit letter
+- **Proof of address**: a utility bill, lease, or piece of mail with your name and address
+- **Insurance card**: if you have one; many services help people without insurance
+- **Social Security card or number**: for certain benefit programs
 
 ### Information to have handy
 
@@ -74,7 +74,7 @@ When you reach someone at a resource, these questions can help you understand wh
 
 ### Don't worry about being perfect
 
-If you're missing a document, say so. Most organizations will work with what you have or tell you exactly what to bring next time. The goal is to get connected — not to pass a test.`,
+If you're missing a document, say so. Most organizations will work with what you have or tell you exactly what to bring next time. The goal is to get connected, not to pass a test.`,
   },
   {
     id: "211-vs-988",
@@ -82,9 +82,9 @@ If you're missing a document, say so. Most organizations will work with what you
     summary:
       "Two essential hotlines, two different purposes. Here's how to choose the right one.",
     icon: "Phone",
-    content: `Both 211 and 988 are free, confidential, and available around the clock. But they serve very different needs. Here's a quick guide to help you — or someone you're helping — reach the right line.
+    content: `Both 211 and 988 are free, confidential, and available around the clock. But they serve very different needs. Here's a quick guide to help you, or someone you're helping, reach the right line.
 
-### 211 — Community Services & Referrals
+### 211: Community Services & Referrals
 
 **Call or text 211 when you need help with:**
 - Finding food, housing, or shelter
@@ -93,11 +93,11 @@ If you're missing a document, say so. Most organizations will work with what you
 - Connecting to health care, legal aid, or job training
 - Any non-emergency community service need
 
-211 is Iowa's front door to thousands of local services. Trained specialists listen to your situation, then connect you to the most relevant programs — often right in the Cedar Valley.
+211 is Iowa's front door to thousands of local services. Trained specialists listen to your situation, then connect you to the most relevant programs, often right in the Cedar Valley.
 
 **Best for:** practical, day-to-day needs and service navigation.
 
-### 988 — Suicide & Crisis Lifeline
+### 988: Suicide & Crisis Lifeline
 
 **Call, text, or chat 988 when:**
 - You or someone you know is thinking about suicide
@@ -106,13 +106,13 @@ If you're missing a document, say so. Most organizations will work with what you
 - You need immediate emotional support
 - A friend or family member is in emotional distress
 
-988 connects you to trained crisis counselors who can help in the moment and connect you to follow-up care. You don't have to be "in danger" to call — if you're hurting, that's enough.
+988 connects you to trained crisis counselors who can help in the moment and connect you to follow-up care. You don't have to be "in danger" to call; if you're hurting, that's enough.
 
 **Best for:** emotional crisis, suicidal thoughts, immediate mental health support.
 
 ### What about 911?
 
-Call 911 when there's an immediate threat to life or safety — a medical emergency, violence, fire, or a situation where someone could be seriously harmed right now. If you're unsure whether it's a 911 or 988 situation, either line can help route you correctly.
+Call 911 when there's an immediate threat to life or safety: a medical emergency, violence, fire, or a situation where someone could be seriously harmed right now. If you're unsure whether it's a 911 or 988 situation, either line can help route you correctly.
 
 ### A simple rule of thumb
 
@@ -147,14 +147,14 @@ Rather than sending a list of phone numbers, offer to sit together and look thro
 
 ### Offer to make the first call together
 
-For many people, the hardest part is dialing the number. Offering to sit with someone while they call — or to call on their behalf with their permission — can remove a huge barrier.
+For many people, the hardest part is dialing the number. Offering to sit with someone while they call, or to call on their behalf with their permission, can remove a huge barrier.
 
 ### Know what you can and can't do
 
-You're not a caseworker, therapist, or crisis counselor (unless you are — in which case, thank you). Your role is to:
+You're not a caseworker, therapist, or crisis counselor (unless you are, in which case, thank you). Your role is to:
 - Listen without judgment
 - Help find information
-- Offer practical support — a ride, a meal, a quiet space
+- Offer practical support: a ride, a meal, a quiet space
 - Respect their decisions, even if you'd choose differently
 
 ### Recognize when professional help is needed
@@ -185,7 +185,7 @@ You don't need to know the name of an organization. Try searching for what you n
 - "free clinic"
 - "childcare"
 
-The search looks across resource names, descriptions, services, and categories — so plain-language queries work well.
+The search looks across resource names, descriptions, services, and categories, so plain-language queries work well.
 
 ### Use filters to narrow results
 
@@ -193,15 +193,15 @@ After searching, use the category and location filters to narrow your results:
 - **Category** filters let you focus on a specific type of help
 - **Location** filters show resources in a specific city or area
 
-You can combine filters with search — for example, search "dental" and filter to "Waterloo" to find dental care nearby.
+You can combine filters with search; for example, search "dental" and filter to "Waterloo" to find dental care nearby.
 
 ### Read the full card before calling
 
 Each resource card shows:
-- **What they do** — a brief summary and list of services
-- **Where they are** — city and address
-- **How to reach them** — phone and website
-- **What to know** — cost, hours, eligibility, languages, and accessibility
+- **What they do**: a brief summary and list of services
+- **Where they are**: city and address
+- **How to reach them**: phone and website
+- **What to know**: cost, hours, eligibility, languages, and accessibility
 
 This information can save you time and help you prepare before making contact.
 

@@ -4,7 +4,7 @@ import { SITE_META, FOOTER_SECTIONS, CRISIS_CONTACTS } from "@/content/site";
 
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-card">
+    <footer className="border-t border-dashed border-border bg-background">
       <div className="section-padding section-width py-16 md:py-20">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
@@ -45,7 +45,7 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="mt-12 border-t border-border pt-8">
+        <div className="mt-12 border-t border-dashed border-border pt-8">
           <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
             <div className="flex flex-wrap items-center gap-4">
               <p className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground/60">
@@ -56,7 +56,7 @@ export function Footer() {
                 <a
                   key={contact.label}
                   href={contact.href}
-                  className="rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary transition-colors hover:bg-primary/20"
+                  className="rounded-none border border-dashed border-primary/30 bg-primary/5 px-3 py-1 text-xs font-semibold text-primary transition-colors hover:bg-primary/10"
                 >
                   {contact.action}
                 </a>

@@ -25,6 +25,7 @@ export interface Resource {
   latitude?: number;
   longitude?: number;
   lastVerified?: string;
+  logoUrl?: string;
 }
 
 export interface Category {

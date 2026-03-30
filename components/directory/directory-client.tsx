@@ -68,7 +68,7 @@ export function DirectoryClient() {
         onValueChange={(v) => setCategory(v === "all" ? "" : (v ?? ""))}
       >
         <SelectTrigger
-          className={`rounded-lg bg-card ${mobile ? "w-full" : "w-[200px]"}`}
+          className={`rounded-none border-dashed bg-card ${mobile ? "w-full" : "w-[200px]"}`}
         >
           <SelectValue placeholder="All categories" />
         </SelectTrigger>
@@ -84,7 +84,7 @@ export function DirectoryClient() {
 
       <Select value={city || "all"} onValueChange={(v) => setCity(v === "all" ? "" : (v ?? ""))}>
         <SelectTrigger
-          className={`rounded-lg bg-card ${mobile ? "w-full" : "w-[180px]"}`}
+          className={`rounded-none border-dashed bg-card ${mobile ? "w-full" : "w-[180px]"}`}
         >
           <SelectValue placeholder="All locations" />
         </SelectTrigger>
@@ -101,7 +101,7 @@ export function DirectoryClient() {
       {mobile && hasFilters && (
         <Button
           variant="outline"
-          className="w-full rounded-lg"
+          className="w-full rounded-none border-dashed"
           onClick={() => {
             clearFilters();
             setMobileFiltersOpen(false);
@@ -115,17 +115,17 @@ export function DirectoryClient() {
 
   return (
     <div>
-      <div className="sticky top-16 z-30 border-b border-border bg-card/95 backdrop-blur-sm md:top-[68px]">
+      <div className="sticky top-16 z-30 border-b border-dashed border-border bg-background/95 backdrop-blur-sm md:top-[68px]">
         <div className="section-padding section-width py-4">
           <div className="flex flex-col gap-3 md:flex-row md:items-center">
             <div className="relative flex-1">
               <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
               <Input
                 type="search"
-                placeholder='Search resources — try "food pantry" or "counseling"'
+                placeholder='Try "food pantry", "counseling", or another need'
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                className="h-11 rounded-lg bg-muted pl-10 pr-10 text-sm"
+                className="h-11 rounded-none border-dashed bg-card pl-10 pr-10 text-sm shadow-none"
                 aria-label="Search resources"
               />
               {query && (
@@ -151,7 +151,7 @@ export function DirectoryClient() {
                 render={
                   <Button
                     variant="outline"
-                    className="gap-2 rounded-lg md:hidden"
+                    className="gap-2 rounded-none border-dashed md:hidden"
                   />
                 }
               >
@@ -166,7 +166,7 @@ export function DirectoryClient() {
                   </Badge>
                 )}
               </SheetTrigger>
-              <SheetContent side="bottom" className="rounded-t-2xl bg-card">
+              <SheetContent side="bottom" className="rounded-t-none border-t border-dashed border-border bg-background">
                 <SheetHeader>
                   <SheetTitle className="font-display">
                     Filter Resources
@@ -184,7 +184,7 @@ export function DirectoryClient() {
               {query && (
                 <Badge
                   variant="secondary"
-                  className="gap-1 rounded-full bg-primary/10 text-primary"
+                  className="gap-1 rounded-none border border-dashed border-primary/30 bg-primary/5 text-primary"
                 >
                   &quot;{query}&quot;
                   <button
@@ -198,7 +198,7 @@ export function DirectoryClient() {
               {category && category !== "all" && (
                 <Badge
                   variant="secondary"
-                  className="gap-1 rounded-full bg-primary/10 text-primary"
+                  className="gap-1 rounded-none border border-dashed border-primary/30 bg-primary/5 text-primary"
                 >
                   {category}
                   <button
@@ -212,7 +212,7 @@ export function DirectoryClient() {
               {city && city !== "all" && (
                 <Badge
                   variant="secondary"
-                  className="gap-1 rounded-full bg-primary/10 text-primary"
+                  className="gap-1 rounded-none border border-dashed border-primary/30 bg-primary/5 text-primary"
                 >
                   {city}
                   <button
@@ -242,8 +242,7 @@ export function DirectoryClient() {
               : `${results.length} resources found`}
             {hasFilters && (
               <span className="text-muted-foreground/60">
-                {" "}
-                — {query ? `matching "${query}"` : "with current filters"}
+                {query ? `, matching "${query}"` : ", with current filters"}
               </span>
             )}
           </p>

@@ -5,7 +5,8 @@ export const SITE_META = {
   tagline: "Find community resources across the Cedar Valley.",
   description:
     "Cedar Compass helps Cedar Falls, Waterloo, and Cedar Valley residents find local support for food, housing, health, employment, and more.",
-  serviceArea: "Cedar Valley — including Cedar Falls, Waterloo, and Black Hawk County",
+  serviceArea:
+    "Cedar Valley, including Cedar Falls, Waterloo, and Black Hawk County",
   serviceAreaShort: "Cedar Valley",
   trustLine: "Student-built. Source-cited. Designed for real people.",
 };
@@ -22,13 +23,14 @@ export const NAV_ITEMS: NavItem[] = [
 export const CRISIS_CONTACTS: CrisisContact[] = [
   {
     label: "988",
-    detail: "Suicide & Crisis Lifeline — call, text, or chat 24/7.",
+    detail: "Suicide & Crisis Lifeline: call, text, or chat 24/7.",
     href: "tel:988",
     action: "Call 988",
   },
   {
     label: "211",
-    detail: "Community services & referrals — food, housing, utilities, and more.",
+    detail:
+      "Community services and referrals: food, housing, utilities, and more.",
     href: "tel:211",
     action: "Call 211",
   },
