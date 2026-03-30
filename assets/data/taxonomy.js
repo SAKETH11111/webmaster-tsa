@@ -1,0 +1,98 @@
+export const CATEGORY_TAXONOMY = [
+  {
+    slug: "food-assistance",
+    label: "Food Assistance",
+    description: "Pantries, meals, grocery support, and nutrition access.",
+    level: "Primary",
+    showOnHome: true,
+    icon: "food",
+    accent: "harvest",
+  },
+  {
+    slug: "housing-and-shelter",
+    label: "Housing & Shelter",
+    description: "Emergency housing, shelter, rent help, and housing guidance.",
+    level: "Primary",
+    showOnHome: true,
+    icon: "housing",
+    accent: "river",
+  },
+  {
+    slug: "mental-health-and-crisis",
+    label: "Mental Health & Crisis",
+    description: "Counseling, crisis lines, urgent support, and emotional wellness.",
+    level: "Primary",
+    showOnHome: true,
+    icon: "mental-health",
+    accent: "clay",
+  },
+  {
+    slug: "health-and-medical",
+    label: "Health & Medical",
+    description: "Clinics, low-cost care, preventative services, and referrals.",
+    level: "Primary",
+    showOnHome: true,
+    icon: "health",
+    accent: "evergreen",
+  },
+  {
+    slug: "employment-and-financial-help",
+    label: "Employment & Financial Help",
+    description: "Jobs, training, utility support, and benefits guidance.",
+    level: "Primary",
+    showOnHome: true,
+    icon: "employment",
+    accent: "river",
+  },
+  {
+    slug: "family-and-child-support",
+    label: "Family & Child Support",
+    description: "Childcare, parenting support, and youth and family programs.",
+    level: "Primary",
+    showOnHome: true,
+    icon: "family",
+    accent: "clay",
+  },
+  {
+    slug: "transportation",
+    label: "Transportation",
+    description: "Transit, rides, and mobility support.",
+    level: "Secondary",
+    showOnHome: false,
+    icon: "transportation",
+    accent: "river",
+  },
+  {
+    slug: "education-and-community-services",
+    label: "Education & Community Services",
+    description: "Libraries, tutoring, legal aid, and community spaces.",
+    level: "Primary",
+    showOnHome: true,
+    icon: "education",
+    accent: "evergreen",
+  },
+  {
+    slug: "seniors-and-disability-support",
+    label: "Seniors & Disability Support",
+    description: "Aging services, independent living, and accessibility support.",
+    level: "Secondary",
+    showOnHome: false,
+    icon: "seniors",
+    accent: "harvest",
+  },
+  {
+    slug: "domestic-violence-and-safety",
+    label: "Domestic Violence & Safety",
+    description: "Shelter, advocacy, survivor support, and legal safety help.",
+    level: "Secondary",
+    showOnHome: false,
+    icon: "safety",
+    accent: "clay",
+  },
+];
+
+export const CATEGORY_LABELS = CATEGORY_TAXONOMY.map((category) => category.label);
+
+export function getCategoryByLabel(label) {
+  return CATEGORY_TAXONOMY.find((category) => category.label === label);
+}

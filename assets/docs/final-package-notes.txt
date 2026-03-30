@@ -1,0 +1,7 @@
+Reserved document slots for later TSA packaging:
+
+- Copyright Checklist PDF
+- Work Log PDF
+- Any additional compliance documents required in the final submission package
+
+These placeholders exist so the References page can link to a stable docs location during the scaffold phase.
